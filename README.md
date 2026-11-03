@@ -7,12 +7,17 @@ A Python-based baseball analytics project that uses Statcast pitch data. The lon
 - Player lookup using PyBaseball
 - Statcast pitch data retrieval
 - Dataset inspection
-- CSV export
+- Raw CSV export
+- Pitch usage analysis by pitch type
+- Average pitch velocity and spin rate calculations
+- Reusable pitch summary function using Pandas
+- Processed pitch summary CSV export
 
 ## Planned Features
 - Full-season Statcast downloads
 - SQL database integration
-- Pitch usage and performance analysis
+- Multi-pitcher performance comparisons
+- Pitch movement and effectiveness analysis
 - Advanced visualizations
 - Power BI dashboard
 - Tableau dashboard
@@ -30,10 +35,14 @@ A Python-based baseball analytics project that uses Statcast pitch data. The lon
 - Streamlit
 
 ## Project Status
-In development
+In development. Currently supports Statcast data retrieval, pitch analysis, and processed CSV exports.
+
+The current analysis uses a 102-pitch sample from Paul Skenes' 2025 season.
 
 ## Future Development
-This project is being developed incrementally as part of a broader data analytics portfolio.
+The next steps include expanding the dataset, adding data validation, and integrating SQL for more advanced analysis and reporting.
+
+this project is being developed incrementally as part of a broader data analytics portfolio.
 
 ## Screenshots
 Coming soon
